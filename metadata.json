@@ -1,0 +1,6 @@
+{
+  "name": "Zalando Support AI Dashboard",
+  "description": "Dashboard profesional para el triaje automatizado de incidencias de post-venta de Zalando, utilizando IA para clasificación y extracción de datos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
